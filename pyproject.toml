@@ -1,7 +1,7 @@
 [project]
 name = "sandbagging-replication"
 version = "0.1.0"
-description = "How robust are prompted-sandbagging measurements to various factors ?"
+description = "Determining the robustness of sandbagging measurements depending on prompt wording, refusal handling and sampling noise. Built with Inspect."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
@@ -16,6 +16,7 @@ dependencies = [
 
 [dependency-groups]
 dev = [
+    "pre-commit>=4.7.0",
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
