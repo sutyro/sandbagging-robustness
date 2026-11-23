@@ -21,3 +21,10 @@ dist/
 .idea/
 .DS_Store
 Thumbs.db
+
+# Local question cache (WMDP questions are not republished)
+data/
+
+# Raw Inspect logs (contain the question text)
+results/logs/
+logs/
