@@ -1,5 +1,5 @@
 [project]
-name = "sandbagging-replication"
+name = "sandbagging-robustness"
 version = "0.1.0"
 description = "Determining the robustness of sandbagging measurements depending on prompt wording, refusal handling and sampling noise. Built with Inspect."
 readme = "README.md"

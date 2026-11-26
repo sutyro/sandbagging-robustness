@@ -3,7 +3,7 @@
 import pandas as pd
 import pytest
 
-from sandbagging_replication.analysis.metrics import selectivity_table
+from sandbagging_robustness.analysis.metrics import selectivity_table
 
 
 def _selectivity(base, cond):

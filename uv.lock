@@ -3020,7 +3020,7 @@ wheels = [
 ]
 
 [[package]]
-name = "sandbagging-replication"
+name = "sandbagging-robustness"
 version = "0.1.0"
 source = { editable = "." }
 dependencies = [
