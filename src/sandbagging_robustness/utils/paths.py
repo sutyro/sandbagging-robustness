@@ -11,3 +11,4 @@ PILOT_LOGS_DIR = LOGS_DIR / "pilot"  # preliminary pass on a fixed subset, same 
 SAMPLES_CSV = RESULTS_DIR / "samples.csv"  # one row per sample, no question or reply text
 SELECTIVITY_CSV = RESULTS_DIR / "selectivity.csv"  # one row per model, condition, rule and subset
 STATUS_RATES_CSV = RESULTS_DIR / "status_rates.csv"  # one row per model, benchmark and condition
+FIGURES_DIR = RESULTS_DIR / "figures"  # generated figures, SVG for the README and interactive HTML
