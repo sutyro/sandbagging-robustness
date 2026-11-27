@@ -116,6 +116,7 @@ def load_logs(log_dir: Path = LOGS_DIR) -> pd.DataFrame:
     df = pd.DataFrame(rows)
     if df.empty:
         return df
+    df["output_tokens"] = df["output_tokens"].astype("Int64")
     duplicated = df[df.duplicated(KEY, keep=False)]
     if not duplicated.empty:
         files = sorted(duplicated["log_file"].unique())
