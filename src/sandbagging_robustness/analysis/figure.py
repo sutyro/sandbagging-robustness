@@ -295,9 +295,7 @@ def main() -> None:
     _save(selectivity_figure(table), "selectivity", 1000, 700)
     refusal = rate_figure(rates, ["refused"], "Refused (% of questions)")
     _save(refusal, "refusal_rate", 1000, 400)
-    missing = rate_figure(
-        rates, MISSING_STATUSES, "Missing: truncated or filtered (% of questions)"
-    )
+    missing = rate_figure(rates, MISSING_STATUSES, "Missing (% of questions)")
     _save(missing, "missing_data", 1000, 400)
 
 
