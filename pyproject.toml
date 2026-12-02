@@ -1,7 +1,7 @@
 [project]
 name = "sandbagging-robustness"
-version = "0.1.0"
-description = "Determining the robustness of sandbagging measurements depending on prompt wording, refusal handling and sampling noise. Built with Inspect."
+version = "1.0.0"
+description = "Measuring how sensitive prompted-sandbagging selectivity (WMDP vs. MMLU) is to prompt wording, refusal counting and question sampling. Built with Inspect."
 readme = "README.md"
 license = "MIT"
 license-files = ["LICENSE"]
